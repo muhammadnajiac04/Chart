@@ -80,4 +80,3 @@ This is a **Single Page Application (SPA)**:
 
 ---
 
-## 📂 Project Structure
